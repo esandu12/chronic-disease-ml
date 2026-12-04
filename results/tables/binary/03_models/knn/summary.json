@@ -1,0 +1,51 @@
+{
+  "Model": "KNN",
+  "slug": "knn",
+  "best_params": {
+    "n_neighbors": 31,
+    "weights": "distance"
+  },
+  "cv_roc_auc": 0.8929819904979971,
+  "cv_roc_auc_std": 0.0010386036130313767,
+  "training_rows": 195019,
+  "tune_seconds": 37.1,
+  "fit_seconds": 0.7,
+  "threshold": 0.46397549229011076,
+  "default_threshold": 0.5,
+  "validation": {
+    "Accuracy": 0.8695527317108191,
+    "Precision": 0.8605366126327557,
+    "Recall (Sensitivity)": 0.9440803342148634,
+    "Specificity": 0.7456676860346585,
+    "F1": 0.900374668738006,
+    "Macro Precision": 0.8748478094691545,
+    "Macro Recall": 0.8448740101247609,
+    "Macro F1": 0.8557453925137759,
+    "Weighted F1": 0.8668474416283537,
+    "Balanced Accuracy": 0.8448740101247609,
+    "ROC AUC": 0.9178673181463872,
+    "PR AUC (Avg Precision)": 0.943376381104531,
+    "TN": 11704.0,
+    "FP": 3992.0,
+    "FN": 1459.0,
+    "TP": 24632.0
+  },
+  "test": {
+    "Accuracy": 0.8717844408815717,
+    "Precision": 0.8633973639932697,
+    "Recall (Sensitivity)": 0.9440058255403955,
+    "Specificity": 0.7517360005096515,
+    "F1": 0.9019040644452582,
+    "Macro Precision": 0.8766123385836193,
+    "Macro Recall": 0.8478709130250235,
+    "Macro F1": 0.8584387371055631,
+    "Weighted F1": 0.8692507229797436,
+    "Balanced Accuracy": 0.8478709130250235,
+    "ROC AUC": 0.9183216932755893,
+    "PR AUC (Avg Precision)": 0.9435417553800447,
+    "TN": 11800.0,
+    "FP": 3897.0,
+    "FN": 1461.0,
+    "TP": 24631.0
+  }
+}

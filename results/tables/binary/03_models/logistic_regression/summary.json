@@ -1,0 +1,50 @@
+{
+  "Model": "Logistic Regression",
+  "slug": "logistic_regression",
+  "best_params": {
+    "C": 10
+  },
+  "cv_roc_auc": 0.8664384384156462,
+  "cv_roc_auc_std": 0.0025524303212453208,
+  "training_rows": 195019,
+  "tune_seconds": 3.5,
+  "fit_seconds": 1.1,
+  "threshold": 0.4659858020959044,
+  "default_threshold": 0.5,
+  "validation": {
+    "Accuracy": 0.772584775169311,
+    "Precision": 0.8364159974040724,
+    "Recall (Sensitivity)": 0.7903491625464719,
+    "Specificity": 0.7430555555555556,
+    "F1": 0.8127303182579565,
+    "Macro Precision": 0.7585745427982249,
+    "Macro Recall": 0.7667023590510138,
+    "Macro F1": 0.7616303210285182,
+    "Weighted F1": 0.7743420369018763,
+    "Balanced Accuracy": 0.7667023590510138,
+    "ROC AUC": 0.8647871283038966,
+    "PR AUC (Avg Precision)": 0.9179779608181495,
+    "TN": 11663.0,
+    "FP": 4033.0,
+    "FN": 5470.0,
+    "TP": 20621.0
+  },
+  "test": {
+    "Accuracy": 0.7727153078561344,
+    "Precision": 0.8369476933073424,
+    "Recall (Sensitivity)": 0.7898589606009505,
+    "Specificity": 0.744218640504555,
+    "F1": 0.8127218234876568,
+    "Macro Precision": 0.7587593112618856,
+    "Macro Recall": 0.7670388005527528,
+    "Macro F1": 0.7618474919884879,
+    "Weighted F1": 0.7745024652095237,
+    "Balanced Accuracy": 0.7670388005527528,
+    "ROC AUC": 0.8670921157532061,
+    "PR AUC (Avg Precision)": 0.9191887265580169,
+    "TN": 11682.0,
+    "FP": 4015.0,
+    "FN": 5483.0,
+    "TP": 20609.0
+  }
+}

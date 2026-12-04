@@ -1,0 +1,51 @@
+{
+  "Model": "SVM (RBF)",
+  "slug": "svm_rbf",
+  "best_params": {
+    "C": 3,
+    "gamma": "scale"
+  },
+  "cv_roc_auc": 0.9007770941287734,
+  "cv_roc_auc_std": 0.002204459791440003,
+  "training_rows": 10000,
+  "tune_seconds": 26.7,
+  "fit_seconds": 2.9,
+  "threshold": -0.5922415993150932,
+  "default_threshold": 0.0,
+  "validation": {
+    "Accuracy": 0.8703903127767009,
+    "Precision": 0.8585301564179932,
+    "Recall (Sensitivity)": 0.9487562761105361,
+    "Specificity": 0.7401248725790011,
+    "F1": 0.9013910130361955,
+    "Macro Precision": 0.8776593965662608,
+    "Macro Recall": 0.8444405743447686,
+    "Macro F1": 0.8561754367100698,
+    "Weighted F1": 0.8674233347623369,
+    "Balanced Accuracy": 0.8444405743447686,
+    "ROC AUC": 0.908153962552301,
+    "PR AUC (Avg Precision)": 0.9343228653742323,
+    "TN": 11617.0,
+    "FP": 4079.0,
+    "FN": 1337.0,
+    "TP": 24754.0
+  },
+  "test": {
+    "Accuracy": 0.873315944387279,
+    "Precision": 0.8614026551748106,
+    "Recall (Sensitivity)": 0.9499463437068834,
+    "Specificity": 0.7459387144040263,
+    "F1": 0.903510370721394,
+    "Macro Precision": 0.8805284501383082,
+    "Macro Recall": 0.8479425290554548,
+    "Macro F1": 0.8595637671383509,
+    "Weighted F1": 0.8704954703197081,
+    "Balanced Accuracy": 0.8479425290554548,
+    "ROC AUC": 0.9102553266832195,
+    "PR AUC (Avg Precision)": 0.9362383289944873,
+    "TN": 11709.0,
+    "FP": 3988.0,
+    "FN": 1306.0,
+    "TP": 24786.0
+  }
+}
