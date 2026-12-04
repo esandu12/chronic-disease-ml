@@ -1,0 +1,52 @@
+{
+  "Model": "Random Forest",
+  "slug": "random_forest",
+  "best_params": {
+    "max_depth": 20,
+    "max_features": 0.5,
+    "min_samples_leaf": 1
+  },
+  "cv_roc_auc": 0.9344763193145088,
+  "cv_roc_auc_std": 0.0024004780626739708,
+  "training_rows": 195019,
+  "tune_seconds": 207.7,
+  "fit_seconds": 125.8,
+  "threshold": 0.4703022867827926,
+  "default_threshold": 0.5,
+  "validation": {
+    "Accuracy": 0.8752243520712183,
+    "Precision": 0.862033087087712,
+    "Recall (Sensitivity)": 0.9526273427618719,
+    "Specificity": 0.7465596330275229,
+    "F1": 0.9050688223727332,
+    "Macro Precision": 0.883309271658724,
+    "Macro Recall": 0.8495934878946974,
+    "Macro F1": 0.8615396467884608,
+    "Weighted F1": 0.8723680331334608,
+    "Balanced Accuracy": 0.8495934878946974,
+    "ROC AUC": 0.9357280833244547,
+    "PR AUC (Avg Precision)": 0.9605418716689609,
+    "TN": 11718.0,
+    "FP": 3978.0,
+    "FN": 1236.0,
+    "TP": 24855.0
+  },
+  "test": {
+    "Accuracy": 0.8781976118117207,
+    "Precision": 0.864694033479197,
+    "Recall (Sensitivity)": 0.9542388471562164,
+    "Specificity": 0.7517997069503727,
+    "F1": 0.9072623255474984,
+    "Macro Precision": 0.8864062702986597,
+    "Macro Recall": 0.8530192770532945,
+    "Macro F1": 0.864930479656504,
+    "Weighted F1": 0.875460512393274,
+    "Balanced Accuracy": 0.8530192770532945,
+    "ROC AUC": 0.9372187688550141,
+    "PR AUC (Avg Precision)": 0.9613090172593272,
+    "TN": 11801.0,
+    "FP": 3896.0,
+    "FN": 1194.0,
+    "TP": 24898.0
+  }
+}

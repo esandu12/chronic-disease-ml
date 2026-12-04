@@ -1,0 +1,51 @@
+{
+  "Model": "Decision Tree",
+  "slug": "decision_tree",
+  "best_params": {
+    "max_depth": 10,
+    "min_samples_leaf": 50
+  },
+  "cv_roc_auc": 0.9278298252246097,
+  "cv_roc_auc_std": 0.0025430128769395226,
+  "training_rows": 195019,
+  "tune_seconds": 14.8,
+  "fit_seconds": 2.3,
+  "threshold": 0.31092030372612006,
+  "default_threshold": 0.5,
+  "validation": {
+    "Accuracy": 0.8696005934860124,
+    "Precision": 0.8553573887894229,
+    "Recall (Sensitivity)": 0.9521674140508222,
+    "Specificity": 0.7323521916411825,
+    "F1": 0.9011698558084701,
+    "Macro Precision": 0.8787106334985332,
+    "Macro Recall": 0.8422598028460023,
+    "Macro F1": 0.854783387765693,
+    "Weighted F1": 0.8663225586873832,
+    "Balanced Accuracy": 0.8422598028460023,
+    "ROC AUC": 0.9298846625808337,
+    "PR AUC (Avg Precision)": 0.9479281672094675,
+    "TN": 11495.0,
+    "FP": 4201.0,
+    "FN": 1248.0,
+    "TP": 24843.0
+  },
+  "test": {
+    "Accuracy": 0.8734116633563856,
+    "Precision": 0.8580625172128891,
+    "Recall (Sensitivity)": 0.955273647094895,
+    "Specificity": 0.73733834490667,
+    "F1": 0.9040623866521581,
+    "Macro Precision": 0.8832342254065387,
+    "Macro Recall": 0.8463059960007826,
+    "Macro F1": 0.8590218396443856,
+    "Weighted F1": 0.8702256608926996,
+    "Balanced Accuracy": 0.8463059960007826,
+    "ROC AUC": 0.9319483537168715,
+    "PR AUC (Avg Precision)": 0.9491705196797908,
+    "TN": 11574.0,
+    "FP": 4123.0,
+    "FN": 1167.0,
+    "TP": 24925.0
+  }
+}
