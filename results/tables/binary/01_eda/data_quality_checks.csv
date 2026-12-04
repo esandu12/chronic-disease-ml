@@ -1,0 +1,9 @@
+,count
+rows,280985
+missing cells,0
+exact duplicate rows,2284
+duplicate predictor rows (after excluding columns),2978
+predictor groups with conflicting binary target,588
+BMI > 60,115
+diastolic >= systolic BP,15022
+age < 18,14925

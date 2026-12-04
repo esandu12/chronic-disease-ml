@@ -1,0 +1,16 @@
+column,single_feature_AUC,reason
+label,1.0,IS the binary target
+disease_flags,1.0,encodes the three disease flags
+sublabel,1.0,8-class version of the target (N = Normal)
+composite_key,0.8868378421225557,ends in the diabetes Yes/No flag
+hypertension,0.8580541267863909,hypertension part of the target
+source_dataset,0.8319402951262165,which file the row came from
+heart_disease,0.8131276553672785,heart-disease part of the target
+diabetes,0.7890104020080297,diabetes part of the target
+age_normalized,0.641598901110132,recoded/duplicate column (team exclusion list)
+age_level,0.632249307266469,recoded/duplicate column (team exclusion list)
+bmi_level,0.6066237971613702,recoded/duplicate column (team exclusion list)
+high_blood_pressure,0.6011405875363869,recoded/duplicate column (team exclusion list)
+blood_pressure,0.553442520042056,recoded/duplicate column (team exclusion list)
+low_hdl_cholesterol,0.5347860611477535,recoded/duplicate column (team exclusion list)
+high_ldl_cholesterol,0.5154460211518921,recoded/duplicate column (team exclusion list)

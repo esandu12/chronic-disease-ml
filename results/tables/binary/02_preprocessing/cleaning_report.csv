@@ -1,0 +1,9 @@
+check,count
+raw rows,280985
+missing cells,0
+zero/negative values in must-be-positive columns,0
+exact duplicates removed,2284
+flag: BMI > 60 (kept),115
+flag: diastolic >= systolic (kept),15022
+flag: age < 18 (kept),14734
+rows after cleaning,278701

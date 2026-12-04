@@ -1,0 +1,5 @@
+feature,formula,idea,mean_Normal,mean_Abnormal,single_feature_AUC
+cholesterol_hdl_ratio,cholesterol / hdl,cardiovascular risk ratio,3.548856966650125,3.839184626109299,0.513360785433723
+triglycerides_hdl_ratio,triglycerides / hdl,insulin-resistance marker,3.3055981601689575,2.7152055808271616,0.6623349392689623
+non_hdl_cholesterol,cholesterol - hdl,'bad' cholesterol overall,158.39308353759577,160.03829498763042,0.5132612080321813
+age_bmi_interaction,age * bmi,combined age-weight effect,1175.6324617153264,1505.9311511397375,0.6280992274823802

@@ -1,0 +1,4 @@
+source_dataset,Normal,Abnormal,Abnormal %
+diabetes,80172,15956,16.5987017310253
+heart,1975,7900,80.0
+hypertension,24737,150245,85.86311734921306
