@@ -3,12 +3,12 @@
 ## Deliverables
 - `src/models_baseline_b.py` — Decision Tree and SVM pipelines (same interface as `models_baseline_a.py`)
 - `src/imbalance_experiments.py` — fold-safe imbalance pipelines (imbalanced-learn), CV tuning, validation evaluation
-- `notebooks/03b_feature_selection_baseline_b.ipynb` — first Decision Tree / SVM results on Original / Engineered / Engineered_Selected
+- `notebooks/multiclass/03b_feature_selection_baseline_b.ipynb` — first Decision Tree / SVM results on Original / Engineered / Engineered_Selected
   (also contains tree-importance and RFE checks that support Praboda's feature-selection work)
-- `notebooks/04_baselines_imbalance_dulsara.ipynb` — tuning + imbalance comparison
-- `results/tables/dulsara_cv_tuning.csv`, `dulsara_imbalance_comparison.csv`,
+- `notebooks/multiclass/04_baselines_imbalance_dulsara.ipynb` — tuning + imbalance comparison
+- `results/tables/multiclass/dulsara_cv_tuning.csv`, `dulsara_imbalance_comparison.csv`,
   `dulsara_class_wise_validation_metrics.csv`, `dulsara_settings.json`
-- `results/figures/04_dulsara_imbalance_comparison.png`, `04_dulsara_confusion_matrices.png`
+- `results/figures/multiclass/04_dulsara_imbalance_comparison.png`, `04_dulsara_confusion_matrices.png`
 
 ## Protocol
 - `prepare_dataset()` → `split_three_ways()` (70/15/15 grouped, seed 42) → `build_pipeline(use_engineering=True)`
