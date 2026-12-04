@@ -109,8 +109,8 @@ each training fold.
 The final test set must remain reserved for final evaluation.
 
 ## 9. Deliverables
-- notebooks/02_preprocessing_feature_engineering.ipynb
-- results/tables/part2_engineered_feature_catalogue.csv
-- results/tables/part2_transformed_feature_catalogue.csv
-- results/tables/part2_full_feature_comparison.csv
-- results/figures/part2_feature_comparison.png
+- notebooks/multiclass/02_preprocessing_feature_engineering.ipynb
+- results/tables/multiclass/part2_engineered_feature_catalogue.csv
+- results/tables/multiclass/part2_transformed_feature_catalogue.csv
+- results/tables/multiclass/part2_full_feature_comparison.csv
+- results/figures/multiclass/part2_feature_comparison.png
