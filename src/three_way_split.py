@@ -97,7 +97,7 @@ def split_three_ways(X, y, random_state=42):
     assert set(y_train) == set(y_val) == set(y_test) == set(y)
 
     print("\nSUCCESS: No overlapping predictor groups.")
-    print("SUCCESS: All eight classes represented.")
+    print(f"SUCCESS: All {y.nunique()} classes represented.")
 
     return X_train, X_val, X_test, y_train, y_val, y_test
 
