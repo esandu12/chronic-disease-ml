@@ -1,4 +1,4 @@
-"""Class-imbalance and tuning experiments for Decision Tree and SVM (Package B).
+"""Class-imbalance and tuning experiments for Decision Tree, SVM, Random Forest and XGBoost (Package B).
 
 All resampling happens inside an imbalanced-learn Pipeline, so it is applied
 only to the data passed to ``fit`` (training data or CV training folds).
@@ -40,6 +40,10 @@ def _classifier(model, class_weight, params):
         return SVC(kernel="rbf", class_weight=class_weight, random_state=42, **params)
     if model == "random_forest":
         return RandomForestClassifier(class_weight=class_weight, random_state=42,  n_jobs=1, **params)
+    if model == "xgboost":
+        # wrapper: encodes text labels and turns class_weight="balanced" into sample weights
+        from src.xgboost_model import XGBoostClassifier
+        return XGBoostClassifier(class_weight=class_weight, random_state=42, **params)
     raise ValueError(f"Unknown model: {model}")
 
 
